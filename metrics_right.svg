@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="423.340711318775" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="423.340711318775" y="0" width="22.919515955862277" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="446.26022727463726" y="0" width="7.0451289156988635" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="453.3053561903361" y="0" width="2.8901755013940122" height="8" fill="#6E4C13"/>
-                    <rect mask="url(#languages-bar)" x="456.19553169173014" y="0" width="2.020689998820699" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="458.2162216905508" y="0" width="1.0768753605088777" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="459.2930970510597" y="0" width="0.37778357967381826" height="8" fill="#0298c3"/>
-                    <rect mask="url(#languages-bar)" x="459.6708806307335" y="0" width="0.3291193692664443" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="423.3083299031789" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="423.3083299031789" y="0" width="22.952948329419474" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="446.2612782325984" y="0" width="7.044590032380421" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="453.3058682649788" y="0" width="2.8899544312924266" height="8" fill="#6E4C13"/>
+                    <rect mask="url(#languages-bar)" x="456.19582269627125" y="0" width="2.020535435838937" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="458.21635813211014" y="0" width="1.076792990097383" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="459.2931511222076" y="0" width="0.3777546829323244" height="8" fill="#0298c3"/>
+                    <rect mask="url(#languages-bar)" x="459.6709058051399" y="0" width="0.3290941948601281" height="8" fill="#ededed"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -94,7 +94,7 @@
                         <span class="name">@systemd/systemd</span>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="7.84008237543867 329"/>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="7.837941176470588 329"/>
                             <text x="15" y="15" dominant-baseline="central">2268</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -102,7 +102,7 @@
                         </svg>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="7.834708326019543 329"/>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="7.833333333333333 329"/>
                             <text x="15" y="15" dominant-baseline="central">407</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -146,7 +146,7 @@
                         <span class="name">@fish-shell/fish-shell</span>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="0.02804415462643311 329"/>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="0.028042959427207637 329"/>
                             <text x="15" y="15" dominant-baseline="central">2</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -154,7 +154,7 @@
                         </svg>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="0.02845856640332161 329"/>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="0.028442984352035964 329"/>
                             <text x="15" y="15" dominant-baseline="central">3</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
